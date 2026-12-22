@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="SupportTicketSystem/SupportTicketSystem.csproj" />
+  <Project Path="E:/Asp Dot Net Course/Project/Project 01/SupportTicketSystem/SupportTicketSystem.Api/SupportTicketSystem.Api.csproj" Id="0a3369fe-3f92-4230-8886-755c450e3683" />
+  <Project Path="E:/Asp Dot Net Course/Project/Project 01/SupportTicketSystem/SupportTicketSystem.Application/SupportTicketSystem.Application.csproj" Id="535b5af6-64df-4136-b025-a7893d4410ea" />
+  <Project Path="E:/Asp Dot Net Course/Project/Project 01/SupportTicketSystem/SupportTicketSystem.Domain/SupportTicketSystem.Domain.csproj" Id="91387cf7-c027-42ff-8f10-19b9532baa3e" />
+  <Project Path="E:/Asp Dot Net Course/Project/Project 01/SupportTicketSystem/SupportTicketSystem.Infrastructure/SupportTicketSystem.Infrastructure.csproj" Id="f582aef6-8374-45aa-b7ee-f76676f20db2" />
 </Solution>
