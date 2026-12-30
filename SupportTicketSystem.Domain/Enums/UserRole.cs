@@ -10,6 +10,7 @@ namespace SupportTicketSystem.Domain.Enums
     {
         Customer = 1,
         SupportAgent = 2,
-        Admin = 3
+        Admin = 3,
+        Superuser = 4
     }
 }

@@ -1,18 +1,16 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using SupportTicketSystem.Application.Interfaces.Services;
+using SupportTicketSystem.Application.Services;
 
-namespace SupportTicketSystem.Application
+namespace SupportTicketSystem.Application;
+
+public static class DependencyInjection
 {
-    public static class DependencyInjection
+    public static IServiceCollection AddApplication(this IServiceCollection services)
     {
-        public static IServiceCollection AddApplication(this IServiceCollection services)
-        {
-            // Application services, validators, mappers will be registered here
-            return services;
-        }
+        services.AddScoped<IAuthService, AuthService>();
+        services.AddScoped<ISuperuserService, SuperuserService>();
+
+        return services;
     }
 }
