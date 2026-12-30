@@ -23,6 +23,7 @@ public static class DependencyInjection
 
         services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
         services.AddScoped<IUserRepository, UserRepository>();
+        services.AddScoped<ITicketRepository, TicketRepository>();
 
         services.AddSingleton(JwtSettings.FromConfiguration(configuration));
         services.AddSingleton<IPasswordHasher, PasswordHasher>();
